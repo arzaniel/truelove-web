@@ -1,42 +1,21 @@
-TRUELOVE — DIGITAL LOVE GIFT FINAL V2
+TRUELOVE FINAL V3 — DEMO ROUTING FIX
 
-FOCUS
-Website ini fokus pada alur customer yang sederhana:
-1. Pilih occasion / collection
-2. Lihat live demo lengkap
-3. Pesan langsung via WhatsApp
-4. Jika masih bingung, customer dapat konsultasi dulu via WhatsApp
+IMPORTANT:
+Upload ALL files and folders in this package to the ROOT of the same GitHub repository.
+Do not upload only index.html.
 
-LAUNCH COLLECTION + DEMO
-- demos/dear-you.html
-- demos/our-story.html
-- demos/love-wrapped.html
-- demos/love-quest.html
-- demos/memory-museum.html
+Demo URLs supported:
+- /demos/dear-you.html
+- /demos/our-story.html
+- /demos/love-wrapped.html
+- /demos/love-quest.html
+- /demos/memory-museum.html
 
-CARA GANTI FOTO / LAGU CUSTOMER
-1. Buka folder assets/customer/
-2. Ganti photo-01.svg sampai photo-12.svg dengan foto customer.
-3. Untuk cara paling mudah, pertahankan nama/path file. Jika format/ekstensi diubah, update demos/demo-data.js.
-4. Ganti assets/customer/music-demo.wav dengan audio yang customer berikan/izinkan, atau update path music di demos/demo-data.js.
-5. Buka demos/demo-data.js untuk mengganti:
-   - nama pengirim/penerima
-   - tanggal hubungan
-   - love letter
-   - reasons
-   - open when messages
-   - secret code
-   - timeline
-   - wrapped stats
-   - quest content
-   - museum rooms
+Vercel also supports the clean-looking aliases:
+- /demos/dear-you
+- /demos/our-story
+- /demos/love-wrapped
+- /demos/love-quest
+- /demos/memory-museum
 
-FILE PENTING ADMIN
-- demos/demo-data.js = pusat konten customer untuk semua demo/template
-- assets/customer/README_REPLACE_MEDIA.txt = panduan media
-
-DEPLOY
-Upload seluruh ISI folder TRUELOVE_FINAL_V2 ke root repository GitHub lalu deploy repository tersebut ke Vercel.
-
-WHATSAPP ADMIN
-085872205813
+The V3 package includes both explicit HTML files and directory index fallbacks, so the demos remain robust on Vercel and ordinary static hosting.

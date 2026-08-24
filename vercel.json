@@ -1,1 +1,11 @@
-{"cleanUrls":true,"trailingSlash":false}
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/demos/dear-you", "destination": "/demos/dear-you.html" },
+    { "source": "/demos/our-story", "destination": "/demos/our-story.html" },
+    { "source": "/demos/love-wrapped", "destination": "/demos/love-wrapped.html" },
+    { "source": "/demos/love-quest", "destination": "/demos/love-quest.html" },
+    { "source": "/demos/memory-museum", "destination": "/demos/memory-museum.html" }
+  ]
+}
