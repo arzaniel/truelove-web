@@ -1,36 +1,42 @@
-TRUELOVE — Interactive Digital Gifts
-FINAL MVP / GitHub + Vercel Ready
+TRUELOVE — DIGITAL LOVE GIFT FINAL V2
 
-FILES
-- index.html
-- styles.css
-- script.js
-- favicon.svg
-- vercel.json
+FOCUS
+Website ini fokus pada alur customer yang sederhana:
+1. Pilih occasion / collection
+2. Lihat live demo lengkap
+3. Pesan langsung via WhatsApp
+4. Jika masih bingung, customer dapat konsultasi dulu via WhatsApp
+
+LAUNCH COLLECTION + DEMO
+- demos/dear-you.html
+- demos/our-story.html
+- demos/love-wrapped.html
+- demos/love-quest.html
+- demos/memory-museum.html
+
+CARA GANTI FOTO / LAGU CUSTOMER
+1. Buka folder assets/customer/
+2. Ganti photo-01.svg sampai photo-12.svg dengan foto customer.
+3. Untuk cara paling mudah, pertahankan nama/path file. Jika format/ekstensi diubah, update demos/demo-data.js.
+4. Ganti assets/customer/music-demo.wav dengan audio yang customer berikan/izinkan, atau update path music di demos/demo-data.js.
+5. Buka demos/demo-data.js untuk mengganti:
+   - nama pengirim/penerima
+   - tanggal hubungan
+   - love letter
+   - reasons
+   - open when messages
+   - secret code
+   - timeline
+   - wrapped stats
+   - quest content
+   - museum rooms
+
+FILE PENTING ADMIN
+- demos/demo-data.js = pusat konten customer untuk semua demo/template
+- assets/customer/README_REPLACE_MEDIA.txt = panduan media
 
 DEPLOY
-1. Upload all files in this folder to the ROOT of your GitHub repository.
-2. Import/connect the repository to Vercel.
-3. Framework preset: Other / Static.
-4. No build command is required.
-5. Deploy.
+Upload seluruh ISI folder TRUELOVE_FINAL_V2 ke root repository GitHub lalu deploy repository tersebut ke Vercel.
 
-CURRENT FEATURES
-- Mobile-first premium TRUELOVE landing page
-- Occasion recommender
-- Five launch products: Dear You, Our Story, Love Wrapped, Love Quest, Memory Museum
-- Interactive 3D tilt cards
-- Live Dear You demo with 4 scenes
-- 3D envelope interaction
-- Flip-card interaction
-- Pricing and add-ons
-- Privacy positioning
-- WhatsApp order form with prefilled order details
-- Responsive mobile navigation
-- No background music
-
-WHATSAPP ORDER DESTINATION
-+62 858-7220-5813
-
-NOTE
-Pricing and copy are easy to revise directly in index.html.
+WHATSAPP ADMIN
+085872205813
