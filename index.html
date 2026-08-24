@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#1d1517" />
+  <meta name="description" content="TRUELOVE — Interactive digital gifts made for one person. Love letters, relationship stories, wrapped memories, quests, and memory museums." />
+  <title>TRUELOVE — Interactive Digital Gifts</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav-shell glass">
+      <a href="#home" class="brand" aria-label="TRUELOVE home">
+        <span class="brand-mark">T</span>
+        <span class="brand-copy"><b>TRUELOVE</b><small>digital gifts for one person</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav" id="mainNav">
+        <a href="#experiences">Experiences</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <button class="nav-demo" data-open-demo>Live Demo</button>
+        <a class="nav-cta" href="#order">Create a Gift</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section-pad">
+      <div class="hero-orbit orbit-1" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-2" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">INTERACTIVE DIGITAL LOVE GIFTS</p>
+          <h1>Give them a link<br><span>they’ll never forget.</span></h1>
+          <p class="hero-lead">Bukan sekadar kartu ucapan digital. TRUELOVE mengubah cerita, foto, dan pesanmu menjadi pengalaman interaktif yang dibuat khusus untuk satu orang.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary magnetic" href="#order">Create a Gift <span>↗</span></a>
+            <button class="btn btn-ghost magnetic" data-open-demo>See Live Demo <span>▶</span></button>
+          </div>
+          <div class="trust-row">
+            <span>✦ Mobile-first</span><span>✦ Personalized</span><span>✦ Private option</span><span>✦ No app needed</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="TRUELOVE interactive gift preview">
+          <div class="phone-stage tilt-card">
+            <div class="phone-frame">
+              <div class="phone-island"></div>
+              <div class="phone-screen">
+                <div class="demo-mini-top">for <b>someone special</b> ✦</div>
+                <div class="mini-envelope">
+                  <div class="mini-letter"><span>Dear You,</span><small>I made something just for you.</small></div>
+                  <div class="env-back"></div><div class="env-front"></div><div class="env-flap"></div>
+                </div>
+                <p class="mini-caption">tap to open your gift</p>
+                <div class="mini-pill">TRUELOVE · Dear You</div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-card fc-1 glass">💌 <b>Dear You</b><small>Love Letter</small></div>
+          <div class="floating-card fc-2 glass">🎧 <b>Love Wrapped</b><small>Fun & viral</small></div>
+          <div class="floating-card fc-3 glass">🎮 <b>Love Quest</b><small>Mini game</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="occasion section-pad" id="occasion">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">START WITH THE MOMENT</p>
+          <h2>What’s the occasion?</h2>
+          <p>Pilih momennya. TRUELOVE akan menyarankan experience yang paling cocok.</p>
+        </div>
+        <div class="occasion-grid reveal" id="occasionGrid">
+          <button class="occasion-card active" data-occasion="anniversary"><span>❤️</span><b>Anniversary</b><small>Celebrate your story</small></button>
+          <button class="occasion-card" data-occasion="birthday"><span>🎂</span><b>Birthday</b><small>Make 00:00 unforgettable</small></button>
+          <button class="occasion-card" data-occasion="justbecause"><span>💌</span><b>Just Because</b><small>No reason needed</small></button>
+          <button class="occasion-card" data-occasion="ldr"><span>🌏</span><b>Long Distance</b><small>Feel a little closer</small></button>
+          <button class="occasion-card" data-occasion="sorry"><span>🥺</span><b>I’m Sorry</b><small>Say it better</small></button>
+          <button class="occasion-card" data-occasion="graduation"><span>🎓</span><b>Proud of You</b><small>Celebrate their moment</small></button>
+        </div>
+        <div class="recommendation glass reveal" id="recommendation">
+          <div><small>BEST MATCH FOR ANNIVERSARY</small><h3>Our Story + Love Wrapped</h3><p>Gabungkan sisi emosional dan fun: perjalanan hubungan + statistik lucu yang bisa di-swipe.</p></div>
+          <a href="#experiences" class="text-link">Explore experiences →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="experiences section-pad" id="experiences">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">THE LAUNCH COLLECTION</p>
+          <h2>Five ways to say<br>“this is only for you.”</h2>
+          <p>Setiap experience punya interaction dan reveal moment sendiri. Pilih yang paling cocok dengan hubungan kalian.</p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card glass tilt-card reveal" data-product="Dear You">
+            <div class="card-visual visual-letter"><div class="paper-stack"><i></i><i></i><i></i></div><span class="visual-emoji">💌</span></div>
+            <div class="card-body"><div class="card-kicker"><span>01</span><em>Simple & Romantic</em></div><h3>Dear You</h3><p>Interactive love letter dengan amplop 3D, foto, kartu “things I love about you”, secret message, dan final reveal.</p><div class="feature-pills"><span>3D Envelope</span><span>Love Letter</span><span>Secret Reveal</span></div><div class="card-footer"><b>from Rp39K</b><button data-open-demo>Try demo ↗</button></div></div>
+          </article>
+
+          <article class="experience-card glass tilt-card reveal" data-product="Our Story">
+            <div class="card-visual visual-story"><div class="timeline-art"><i></i><i></i><i></i><i></i></div><span class="visual-emoji">📖</span></div>
+            <div class="card-body"><div class="card-kicker"><span>02</span><em>Emotional</em></div><h3>Our Story</h3><p>Relationship timeline dari first chat, first date, favorite memories, sampai “what’s next” dengan foto dan caption personal.</p><div class="feature-pills"><span>Timeline</span><span>Gallery</span><span>Day Counter</span></div><div class="card-footer"><b>from Rp69K</b><button class="choose-product">Choose ↗</button></div></div>
+          </article>
+
+          <article class="experience-card glass tilt-card reveal" data-product="Love Wrapped">
+            <div class="card-visual visual-wrapped"><div class="wrapped-stat"><b>365</b><small>days together</small></div><span class="visual-emoji">🎧</span></div>
+            <div class="card-body"><div class="card-kicker"><span>03</span><em>Fun & Viral</em></div><h3>Love Wrapped</h3><p>Story-style relationship recap berisi statistik lucu, nickname, favorite photo, momen terbaik, dan your #1 person.</p><div class="feature-pills"><span>Swipe Cards</span><span>Stats</span><span>Shareable</span></div><div class="card-footer"><b>from Rp79K</b><button class="choose-product">Choose ↗</button></div></div>
+          </article>
+
+          <article class="experience-card glass tilt-card reveal" data-product="Love Quest">
+            <div class="card-visual visual-quest"><div class="quest-path"><i>1</i><i>2</i><i>3</i><i>♥</i></div><span class="visual-emoji">🎮</span></div>
+            <div class="card-body"><div class="card-kicker"><span>04</span><em>Interactive</em></div><h3>Love Quest</h3><p>Mini-game romantis berisi trivia hubungan, tebak foto, hidden heart, secret clue, lalu hadiah dibuka di akhir.</p><div class="feature-pills"><span>Mini Game</span><span>Missions</span><span>Unlock Gift</span></div><div class="card-footer"><b>from Rp99K</b><button class="choose-product">Choose ↗</button></div></div>
+          </article>
+
+          <article class="experience-card glass tilt-card reveal premium-card" data-product="Memory Museum">
+            <div class="premium-badge">FLAGSHIP</div>
+            <div class="card-visual visual-museum"><div class="museum-room"><i></i><i></i><i></i></div><span class="visual-emoji">🏛️</span></div>
+            <div class="card-body"><div class="card-kicker"><span>05</span><em>Premium</em></div><h3>Memory Museum</h3><p>Digital exhibition dengan “rooms” untuk The Beginning, Favorite Moments, Things I Love About You, dan The Future.</p><div class="feature-pills"><span>Immersive</span><span>Gallery Rooms</span><span>Premium Motion</span></div><div class="card-footer"><b>from Rp149K</b><button class="choose-product">Choose ↗</button></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="signature section-pad">
+      <div class="container signature-grid">
+        <div class="signature-copy reveal"><p class="eyebrow">THE TRUELOVE SIGNATURE</p><h2>Every gift needs a<br><span>“wait… WHAT?!”</span> moment.</h2><p>Kami mendesain ending yang layak direkam: hidden page, secret reveal, future message, video surprise, atau final message yang muncul setelah recipient menyelesaikan seluruh experience.</p><div class="signature-list"><span>✦ Secret page</span><span>✦ Future locked message</span><span>✦ Voice note</span><span>✦ Video surprise</span><span>✦ Personal love link</span><span>✦ Private PIN</span></div></div>
+        <div class="reveal-device reveal tilt-card"><div class="reveal-screen"><small>wait… there’s one more thing.</small><div class="countdown-ring">♥</div><h3>Out of everyone<br>in this world,<br><em>I’d still choose you.</em></h3><div class="tiny-confetti"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+      </div>
+    </section>
+
+    <section class="how section-pad" id="how">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">HOW IT WORKS</p><h2>From your story to their screen.</h2></div>
+        <div class="steps-grid">
+          <article class="step-card glass reveal"><span>01</span><h3>Choose</h3><p>Pilih occasion dan experience yang paling cocok.</p></article>
+          <article class="step-card glass reveal"><span>02</span><h3>Personalize</h3><p>Kirim nama, foto, cerita, pesan, dan vibe yang kamu inginkan.</p></article>
+          <article class="step-card glass reveal"><span>03</span><h3>We Create</h3><p>TRUELOVE mengubah datamu menjadi digital experience yang personal.</p></article>
+          <article class="step-card glass reveal"><span>04</span><h3>Send & Surprise</h3><p>Kamu dapat satu love link. Tinggal kirim ke orangnya.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing section-pad" id="pricing">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">STARTER PRICING</p><h2>Small link. Big reaction.</h2><p>Harga awal untuk launch. Custom request dan add-on bisa disesuaikan.</p></div>
+        <div class="pricing-table glass reveal">
+          <div class="price-row"><div><b>Dear You</b><small>Interactive Love Letter</small></div><strong>Rp39K</strong><button class="choose-price" data-product="Dear You">Choose</button></div>
+          <div class="price-row"><div><b>Our Story</b><small>Relationship Timeline</small></div><strong>Rp69K</strong><button class="choose-price" data-product="Our Story">Choose</button></div>
+          <div class="price-row"><div><b>Love Wrapped</b><small>Relationship Recap</small></div><strong>Rp79K</strong><button class="choose-price" data-product="Love Wrapped">Choose</button></div>
+          <div class="price-row"><div><b>Love Quest</b><small>Romantic Mini Game</small></div><strong>Rp99K</strong><button class="choose-price" data-product="Love Quest">Choose</button></div>
+          <div class="price-row featured-price"><div><b>Memory Museum</b><small>Premium Digital Exhibition</small></div><strong>Rp149K+</strong><button class="choose-price" data-product="Memory Museum">Choose</button></div>
+        </div>
+        <div class="add-ons reveal"><p class="mini-label">OPTIONAL ADD-ONS</p><div class="addon-pills"><span>Custom Music +10K</span><span>Voice Note +15K</span><span>Video Surprise +20K</span><span>Secret Page +15K</span><span>Future Message +20K</span><span>Express Order +25K</span></div></div>
+      </div>
+    </section>
+
+    <section class="privacy section-pad">
+      <div class="container privacy-card glass reveal">
+        <div><p class="eyebrow">YOUR STORY, YOUR CONTROL</p><h2>Personal should stay personal.</h2><p>Pilih gift sebagai public link atau private gift. Untuk private gift, kamu bisa menambahkan PIN/secret question dan menentukan kapan gift dihapus.</p></div>
+        <div class="privacy-options"><span>🔒 Private PIN</span><span>❓ Secret Question</span><span>🗓️ Delete after 30 / 90 days</span><span>♾️ Keep forever</span></div>
+      </div>
+    </section>
+
+    <section class="order section-pad" id="order">
+      <div class="container order-grid">
+        <div class="order-copy reveal"><p class="eyebrow">CREATE YOUR GIFT</p><h2>Tell us the moment.<br>We’ll make it unforgettable.</h2><p>Isi singkat di bawah. Tombol order akan membuka WhatsApp dengan detail yang sudah terisi otomatis.</p></div>
+        <form class="order-form glass reveal" id="orderForm">
+          <label><span>Nama kamu</span><input id="senderName" required placeholder="Contoh: Arzaniel" /></label>
+          <label><span>Nama penerima</span><input id="recipientName" required placeholder="Contoh: Melvina" /></label>
+          <label><span>Occasion</span><select id="occasionSelect"><option>Anniversary</option><option>Birthday</option><option>Just Because</option><option>Long Distance</option><option>I'm Sorry</option><option>Proud of You</option></select></label>
+          <label><span>Experience</span><select id="productSelect"><option>Dear You</option><option>Our Story</option><option>Love Wrapped</option><option>Love Quest</option><option>Memory Museum</option><option>Custom Experience</option></select></label>
+          <label><span>Vibe</span><select id="themeSelect"><option>Romantic — Ivory & Burgundy</option><option>Dreamy — Night & Lavender</option><option>Cute — Cream & Dusty Pink</option><option>Dark Romance — Black & Wine</option><option>Scrapbook — Paper & Polaroid</option></select></label>
+          <label class="full"><span>Ceritakan singkat gift yang kamu mau</span><textarea id="storyInput" rows="4" placeholder="Contoh: Anniversary 2 tahun, mau yang romantis tapi tetap ada bagian lucu dan secret message di akhir."></textarea></label>
+          <button class="btn btn-primary full magnetic" type="submit">Continue on WhatsApp <span>↗</span></button>
+          <small class="form-note full">Tidak ada pembayaran otomatis di website ini. Order dilanjutkan via WhatsApp.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="faq section-pad" id="faq">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow">FAQ</p><h2>Before you send the link.</h2></div>
+        <div class="faq-list reveal">
+          <details><summary>Recipient perlu install aplikasi?</summary><p>Tidak. TRUELOVE dibuka langsung dari link di browser HP. Tidak perlu install app.</p></details>
+          <details><summary>Apakah bisa pakai foto, video, dan voice note?</summary><p>Bisa. Foto termasuk dalam personalisasi. Video dan voice note tersedia sebagai add-on atau custom request.</p></details>
+          <details><summary>Bisa dibuat private?</summary><p>Bisa. Kamu bisa request PIN, secret question, dan masa aktif tertentu untuk gift.</p></details>
+          <details><summary>Apakah semua gift sama seperti template?</summary><p>Struktur dasar mengikuti experience yang dipilih, tapi nama, foto, cerita, copy, theme, dan beberapa interaction dipersonalisasi.</p></details>
+          <details><summary>Berapa lama proses pembuatannya?</summary><p>Estimasi final akan dikonfirmasi saat order karena tergantung experience dan tingkat personalisasi. Express order bisa tersedia sebagai add-on.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing section-pad">
+      <div class="container closing-card reveal">
+        <p class="eyebrow">MADE FOR ONE PERSON</p>
+        <h2>Some moments deserve<br>more than a message.</h2>
+        <p>Create something they’ll open once—and remember for a long time.</p>
+        <a class="btn btn-primary magnetic" href="#order">Make Someone’s Day <span>♥</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="#home"><span class="brand-mark">T</span><span class="brand-copy"><b>TRUELOVE</b><small>interactive digital gifts</small></span></a><p>A digital experience made for one person.</p></div><div class="footer-links"><a href="#experiences">Experiences</a><a href="#pricing">Pricing</a><a href="#order">Order</a><a href="#faq">FAQ</a></div><div><small>© <span id="year"></span> TRUELOVE Studio</small><small>Made with care, not templates alone.</small></div></div></footer>
+
+  <div class="demo-modal" id="demoModal" aria-hidden="true">
+    <div class="demo-backdrop" data-close-demo></div>
+    <div class="demo-shell">
+      <button class="demo-close" data-close-demo aria-label="Close demo">×</button>
+      <div class="demo-progress"><i id="demoProgress"></i></div>
+      <div class="demo-scene active" data-scene="0">
+        <p class="demo-label">TRUELOVE · DEAR YOU</p><h2>Someone made<br>something for you.</h2><p>Take a moment. This one is yours.</p><button class="demo-btn" data-next-scene>Open My Gift →</button>
+      </div>
+      <div class="demo-scene" data-scene="1">
+        <p class="demo-label">TO: YOU</p><div class="big-envelope" id="bigEnvelope"><div class="letter-card"><span>Dear You,</span><p>I made this little corner of the internet just for you.</p></div><div class="be-back"></div><div class="be-front"></div><div class="be-flap"></div></div><button class="demo-btn ghost" id="openEnvelopeBtn">Tap the envelope</button>
+      </div>
+      <div class="demo-scene" data-scene="2">
+        <p class="demo-label">THINGS I LOVE ABOUT YOU</p><h2>Three little reasons.</h2><div class="flip-grid"><button class="flip-card"><span class="front">01</span><span class="back">You make ordinary days feel special.</span></button><button class="flip-card"><span class="front">02</span><span class="back">Your laugh somehow became my favorite sound.</span></button><button class="flip-card"><span class="front">03</span><span class="back">You feel a lot like home.</span></button></div><button class="demo-btn" data-next-scene>Continue →</button>
+      </div>
+      <div class="demo-scene" data-scene="3">
+        <p class="demo-label">ONE LAST THING</p><div class="lock-orb">♥</div><h2>Out of everyone<br>in this world…</h2><p class="big-final">I’d still choose you.</p><button class="demo-btn" data-close-demo>End Demo ✦</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
